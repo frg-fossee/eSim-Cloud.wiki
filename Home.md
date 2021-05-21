@@ -1,0 +1,60 @@
+Welcome to the eSim-Cloud wiki! 
+
+# Features required
+* In progress
+  * Favourite component (eSim)
+  * Component parameters (eSim)
+  * Dynamic libraries (eSim)
+  * Fix component getting deleted instead of text (Arduino)
+  * Support DHT11 sensor and L293D motor driver IC (Arduino)
+  * LTI
+  * Versioning
+  * Workflow
+* eSim and Arduino
+  * Assignment creation support (teacher-student relationship)
+  * Auto-grading circuits 
+* eSim on Cloud
+  * Simulation version history and compare simulation results
+  * Facility for different types of simulations. Currently only 4 are supported
+* Arduino on Cloud
+  * 7447 decoder IC
+  * ESP8266 wifi module with a logic level convertor from 5v to 3.3v
+  * Ability to change the duty cycle for all PWM pins on the Arduino
+  * Ability to change the value of potentiometer using its knob
+  * ERC for breadboard (https://github.com/frg-fossee/eSim-Cloud/issues/184)
+  * Assembly support for .ino
+  * Tone function for changing frequency of buzzer (https://github.com/frg-fossee/eSim-Cloud/issues/126)
+  * Undo - redo
+  * Rotate/Mirror component
+  * Resize component
+
+
+# Releases
+
+**v1.0: Beta release (Yet to be tagged)**
+
+The following features are already addressed and merged into develop. As and when some more concrete features are added, the same shall be committed to the develop branch and then shall be merged to the master branch. After which a release will be tagged.
+* Arduino on Cloud
+  * Export and Import circuits through json file
+  * Some UI improvements
+* eSim on Cloud
+  * Fix graph generation
+  * Automatically set the graph unit scale based on the data fetched
+  * Download graph output
+* General
+  * Forgot password and change password
+
+**v0.9: Updated alpha release (17 April 2021)**
+* Arduino
+  * Support for LCD 16x2
+  * Components can be dropped onto the breadboard and simulated
+  * Auto-layout complex wiring
+  * Use the shift key to draw perpendicular wires
+  * Fix performance issue in moving components
+  * Replace alert boxes with modals for displaying information/error/messages
+* General
+  * Fix breaking dependencies between pymongo and bson
+
+**v0.8: Initial alpha release (25 June 2020)**
+* The initial alpha release with basic features of simulation (eSim and Arduino)
+
