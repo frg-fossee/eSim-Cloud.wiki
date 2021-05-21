@@ -5,7 +5,6 @@ Welcome to the eSim-Cloud wiki!
   * Favourite component (eSim)
   * Component parameters (eSim)
   * Dynamic libraries (eSim)
-  * Fix component getting deleted instead of text (Arduino)
   * Support DHT11 sensor and L293D motor driver IC (Arduino)
   * LTI
   * Versioning
@@ -36,6 +35,7 @@ Welcome to the eSim-Cloud wiki!
 The following features are already addressed and merged into develop. As and when some more concrete features are added, the same shall be committed to the develop branch and then shall be merged to the master branch. After which a release will be tagged.
 * Arduino on Cloud
   * Export and Import circuits through json file
+  * Fix component getting deleted instead of text (Arduino)
   * Some UI improvements
 * eSim on Cloud
   * Fix graph generation
