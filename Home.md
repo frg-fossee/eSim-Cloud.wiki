@@ -3,7 +3,6 @@ Welcome to the eSim-Cloud wiki!
 # Features required
 * In progress
   * Component parameters (eSim)
-  * Dynamic libraries (eSim)
   * Support DHT11 sensor and L293D motor driver IC (Arduino)
   * LTI
   * Versioning
@@ -41,6 +40,7 @@ The following features are already addressed and merged into develop. As and whe
   * Automatically set the graph unit scale based on the data fetched
   * Download graph output
   * Add/Remove components to/from favourites
+  * Dynamic libraries: Facility for admin/user to upload libraries 
 * General
   * Forgot password and change password
 
