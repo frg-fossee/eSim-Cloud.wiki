@@ -7,6 +7,7 @@ Welcome to the eSim-Cloud wiki!
   * LTI
   * Versioning
   * Workflow
+  * Undo redo (Arduino)
 * eSim and Arduino
   * Assignment creation support (teacher-student relationship)
   * Auto-grading circuits 
@@ -21,7 +22,6 @@ Welcome to the eSim-Cloud wiki!
   * ERC for breadboard (https://github.com/frg-fossee/eSim-Cloud/issues/184)
   * Assembly support for .ino
   * Tone function for changing frequency of buzzer (https://github.com/frg-fossee/eSim-Cloud/issues/126)
-  * Undo - redo
   * Rotate/Mirror component
   * Resize component
 
