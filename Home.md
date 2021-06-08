@@ -38,9 +38,17 @@ The following features are already addressed and merged into develop. As and whe
 * eSim on Cloud
   * Fix graph generation
   * Automatically set the graph unit scale based on the data fetched
+  * Use plot instead of print all > data.txt in Editor mode
   * Download graph output
-  * Add/Remove components to/from favourites
+  * Favourite components: Add/Remove
   * Dynamic libraries: Facility for admin/user to upload libraries 
+  * Support for Transfer Function Analysis
+  * Support Use Initial Conditions (UIC) boolean introduced in the Transient Analysis
+  * Facility to select one or more nodes to plot the graph in the Transient Analysis and DC Sweep
+  * Support for engineering/scientific notation in non-graphical output
+  * Improvement: Replaced 'print' term in 'print all > data.txt' in generated netlist
+  * New circuit in gallery: Astable Multivibrator
+  * Refactored code
 * General
   * Forgot password and change password
 
