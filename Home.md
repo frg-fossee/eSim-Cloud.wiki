@@ -51,6 +51,7 @@ The following features are already addressed and merged into develop. As and whe
   * Refactored code
 * General
   * Forgot password and change password
+  * Redirect to the previously accessed page after login and after resetting password
 
 **v0.9: Updated alpha release (17 April 2021)**
 * Arduino
