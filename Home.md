@@ -28,30 +28,28 @@ Welcome to the eSim-Cloud wiki!
 
 # Releases
 
-**v1.0: Beta release (Yet to be tagged)**
-
-The following features are already addressed and merged into develop. As and when some more concrete features are added, the same shall be committed to the develop branch and then shall be merged to the master branch. After which a release will be tagged.
+**v1.0: Beta release (19 June 2021)**
+* General
+  * Forgot password and change password
+  * Redirect to the previously accessed page after login and after resetting password
 * Arduino on Cloud
   * Export and Import circuits through json file
   * Fix component getting deleted instead of text
   * Some UI improvements
 * eSim on Cloud
-  * Fix graph generation
-  * Automatically set the graph unit scale based on the data fetched
-  * Use plot instead of print all > data.txt in Editor mode
-  * Download graph output
   * Favourite components: Add/Remove
-  * Dynamic libraries: Facility for admin/user to upload libraries 
+  * Dynamic libraries: Facility for admin/user to upload libraries
   * Support for Transfer Function Analysis
+  * New circuit in gallery: Astable Multivibrator
+  * Automatically set the graph unit scale based on the data fetched
   * Support Use Initial Conditions (UIC) boolean introduced in the Transient Analysis
   * Facility to select one or more nodes to plot the graph in the Transient Analysis and DC Sweep
   * Support for engineering/scientific notation in non-graphical output
+  * Use plot instead of print all > data.txt in Editor mode
+  * Facility to download the graph output in CSV format
   * Improvement: Replaced 'print' term in 'print all > data.txt' in generated netlist
-  * New circuit in gallery: Astable Multivibrator
+  * Fix graph generation
   * Refactored code
-* General
-  * Forgot password and change password
-  * Redirect to the previously accessed page after login and after resetting password
 
 **v0.9: Updated alpha release (17 April 2021)**
 * Arduino
