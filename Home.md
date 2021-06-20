@@ -19,6 +19,7 @@ Welcome to the eSim-Cloud wiki!
   * ESP8266 wifi module with a logic level convertor from 5v to 3.3v
   * Ability to change the duty cycle for all PWM pins on the Arduino
   * Ability to change the value of potentiometer using its knob
+  * Incompatible size of components w.r.t. breadboard
   * ERC for breadboard (https://github.com/frg-fossee/eSim-Cloud/issues/184)
   * Assembly support for .ino
   * Tone function for changing frequency of buzzer (https://github.com/frg-fossee/eSim-Cloud/issues/126)
