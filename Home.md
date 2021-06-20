@@ -27,6 +27,13 @@ Welcome to the eSim-Cloud wiki!
 
 
 # Releases
+**v1.1: Updated Beta Release (Yet to be tagged)
+The following features are already addressed and merged into develop. As and when some more concrete features are added, the same shall be committed to the develop branch and then shall be merged to the master branch. After which a release will be tagged.
+* General
+  * Login by pressing enter instead of clicking the Login button
+* eSim on Cloud
+  * Improved the login flow in eSim. Login/Logout from one tab affects all tabs (eSim)
+  * Fix component getting duplicated when dragged on the workspace only if the component is clicked in the left pane to view its description
 
 **v1.0: Beta release (19 June 2021)**
 * General
