@@ -36,6 +36,9 @@ The following features are already addressed and merged into develop. As and whe
 * eSim on Cloud
   * Improved the login flow in eSim. Login/Logout from one tab affects all tabs (eSim)
   * Fix component getting duplicated when dragged on the workspace only if the component is clicked in the left pane to view its description
+  * Fix undo-redo
+* Arduino on Cloud
+  * Import circuits on cloud/temporarily from the dashboard
 
 **v1.0: Beta release (19 June 2021)**
 * General
