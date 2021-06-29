@@ -39,6 +39,8 @@ The following features are already addressed and merged into develop. As and whe
   * Fix undo-redo
 * Arduino on Cloud
   * Import circuits on cloud/temporarily from the dashboard
+  * Improved UI flow
+  * Added support for PWM in LED
 
 **v1.0: Beta release (19 June 2021)**
 * General
