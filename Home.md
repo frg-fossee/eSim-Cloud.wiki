@@ -33,10 +33,15 @@ Welcome to the eSim-Cloud wiki!
 The following features are already addressed and merged into develop. As and when some more concrete features are added, the same shall be committed to the develop branch and then shall be merged to the master branch. After which a release will be tagged.
 * General
   * Login by pressing enter instead of clicking the Login button
+  * Removed mongodb which was used for storing simulation results. Using postgres, i.e. the default one instead.
 * eSim on Cloud
   * Improved the login flow in eSim. Login/Logout from one tab affects all tabs (eSim)
   * Fix component getting duplicated when dragged on the workspace only if the component is clicked in the left pane to view its description
   * Fix undo-redo
+  * Simulation notifications: Loading, Success, Failed
+  * Detailed error message of ngspice if simulation fails
+  * Facility for admin to set time-out limit for each simulation run
+  * Facility for admin to see the statistics of the simulations executed
 * Arduino on Cloud
   * Import circuits on cloud/temporarily from the dashboard
   * Improved UI flow
