@@ -42,10 +42,14 @@ The following features are already addressed and merged into develop. As and whe
   * Detailed error message of ngspice if simulation fails
   * Facility for admin to set time-out limit for each simulation run
   * Facility for admin to see the statistics of the simulations executed
+  * Draggable Pop-up box for displaying component properties
+  * Added key-bindings like Ctrl+S, Ctrl+P, Ctrl+O, Ctrl++, Ctrl--, etc.
 * Arduino on Cloud
   * Import circuits on cloud/temporarily from the dashboard
   * Improved UI flow
   * Added support for PWM in LED
+  * Fix breadboard related bugs 
+  * Fix collision of wires
 
 **v1.0: Beta release (19 June 2021)**
 * General
