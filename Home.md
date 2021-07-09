@@ -44,12 +44,14 @@ The following features are already addressed and merged into develop. As and whe
   * Facility for admin to see the statistics of the simulations executed
   * Draggable Pop-up box for displaying component properties
   * Added key-bindings like Ctrl+S, Ctrl+P, Ctrl+O, Ctrl++, Ctrl--, etc.
+  * Updated version of packages
 * Arduino on Cloud
   * Import circuits on cloud/temporarily from the dashboard
   * Improved UI flow
   * Added support for PWM in LED
   * Fix breadboard related bugs 
   * Fix collision of wires
+  * Updated version of packages
 
 **v1.0: Beta release (19 June 2021)**
 * General
