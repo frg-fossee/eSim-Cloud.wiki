@@ -34,6 +34,7 @@ The following features are already addressed and merged into develop. As and whe
 * General
   * Login by pressing enter instead of clicking the Login button
   * Removed mongodb which was used for storing simulation results. Using postgres, i.e. the default one instead.
+  * Updated version of packages https://github.com/frg-fossee/eSim-Cloud/pull/302
 * eSim on Cloud
   * Improved the login flow in eSim. Login/Logout from one tab affects all tabs (eSim)
   * Fix component getting duplicated when dragged on the workspace only if the component is clicked in the left pane to view its description
@@ -44,14 +45,12 @@ The following features are already addressed and merged into develop. As and whe
   * Facility for admin to see the statistics of the simulations executed
   * Draggable Pop-up box for displaying component properties
   * Added key-bindings like Ctrl+S, Ctrl+P, Ctrl+O, Ctrl++, Ctrl--, etc.
-  * Updated version of packages
 * Arduino on Cloud
   * Import circuits on cloud/temporarily from the dashboard
   * Improved UI flow
   * Added support for PWM in LED
   * Fix breadboard related bugs 
   * Fix collision of wires
-  * Updated version of packages
 
 **v1.0: Beta release (19 June 2021)**
 * General
