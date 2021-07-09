@@ -49,7 +49,9 @@ The following features are already addressed and merged into develop. As and whe
   * Import circuits on cloud/temporarily from the dashboard
   * Improved UI flow
   * Added support for PWM in LED
-  * Fix breadboard related bugs 
+  * Fix breadboard bugs
+    * Deleting a breadboard and adding again caused the circuit to freeze
+    * Deleting a wire deleted other wires too
   * Fix collision of wires
 
 **v1.0: Beta release (19 June 2021)**
