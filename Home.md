@@ -12,7 +12,6 @@ Welcome to the eSim-Cloud wiki!
   * Assignment creation support (teacher-student relationship)
   * Auto-grading circuits 
 * eSim on Cloud
-  * Simulation version history and compare simulation results
   * Facility for different types of simulations. Currently only 4 are supported
 * Arduino on Cloud
   * 7447 decoder IC
@@ -45,6 +44,7 @@ The following features are already addressed and merged into develop. As and whe
   * Facility for admin to see the statistics of the simulations executed
   * Draggable Pop-up box for displaying component properties
   * Added key-bindings like Ctrl+S, Ctrl+P, Ctrl+O, Ctrl++, Ctrl--, etc.
+  * Simulation version history and compare simulation results
 * Arduino on Cloud
   * Import circuits on cloud/temporarily from the dashboard
   * Improved UI flow
