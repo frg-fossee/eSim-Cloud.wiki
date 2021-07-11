@@ -7,7 +7,6 @@ Welcome to the eSim-Cloud wiki!
   * LTI
   * Versioning
   * Workflow
-  * Undo redo (Arduino)
 * eSim and Arduino
   * Assignment creation support (teacher-student relationship)
   * Auto-grading circuits 
@@ -53,6 +52,7 @@ The following features are already addressed and merged into develop. As and whe
     * Deleting a breadboard and adding again caused the circuit to freeze
     * Deleting a wire deleted other wires too
   * Fix collision of wires
+  * Facility to undo/redo
 
 **v1.0: Beta release (19 June 2021)**
 * General
