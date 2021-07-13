@@ -56,6 +56,7 @@ The following features are already addressed and merged into develop. As and whe
     * Deleting a wire deleted other wires too
   * Fix collision of wires
   * Facility to undo/redo
+  * Fix LED bug: LED can not determine if Negative terminal is connected to arduino GND or not
 
 **v1.0: Beta release (19 June 2021)**
 * General
