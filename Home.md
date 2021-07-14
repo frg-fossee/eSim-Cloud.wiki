@@ -54,6 +54,7 @@ The following features are already addressed and merged into develop. As and whe
   * Fix breadboard bugs
     * Deleting a breadboard and adding again caused the circuit to freeze
     * Deleting a wire deleted other wires too
+    * Breadboard functionality does not work as expected in the case of deeply nested circuits
   * Fix collision of wires
   * Facility to undo/redo
   * Fix LED bug: LED can not determine if Negative terminal is connected to arduino GND or not
