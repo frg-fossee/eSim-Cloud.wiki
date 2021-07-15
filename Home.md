@@ -16,7 +16,6 @@ Welcome to the eSim-Cloud wiki!
   * 7447 decoder IC
   * ESP8266 wifi module with a logic level convertor from 5v to 3.3v
   * Ability to change the duty cycle for all PWM pins on the Arduino
-  * Ability to change the value of potentiometer using its knob
   * Incompatible size of components w.r.t. breadboard
   * ERC for breadboard (https://github.com/frg-fossee/eSim-Cloud/issues/184)
   * Assembly support for .ino
@@ -58,6 +57,7 @@ The following features are already addressed and merged into develop. As and whe
   * Fix collision of wires
   * Facility to undo/redo
   * Fix LED bug: LED can not determine if Negative terminal is connected to arduino GND or not
+  * Ability to change the value of potentiometer using its knob for LED
 
 **v1.0: Beta release (19 June 2021)**
 * General
