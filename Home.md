@@ -3,7 +3,7 @@ Welcome to the eSim-Cloud wiki!
 # Features required
 * In progress
   * Component parameters (eSim)
-  * Support DHT11 sensor and L293D motor driver IC (Arduino)
+  * Support DHT11 sensor
   * LTI (eSim and Arduino)
   * Versioning (Arduino)
   * Workflow (Arduino)
@@ -58,6 +58,9 @@ The following features are already addressed and merged into develop. As and whe
   * Facility to undo/redo
   * Fix LED bug: LED can not determine if Negative terminal is connected to arduino GND or not
   * Ability to change the value of potentiometer using its knob for LED
+  * Facility to change RPM of a motor using a potentiometer.
+  * Support for Input pull-up
+  * Support for L293D component
 
 **v1.0: Beta release (19 June 2021)**
 * General
