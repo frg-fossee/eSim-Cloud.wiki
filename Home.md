@@ -62,6 +62,8 @@ The following features are already addressed and merged into develop. As and whe
   * Facility to change RPM of a motor using a potentiometer.
   * Support for Input pull-up
   * Support for L293D component
+  * Support for LDR (Photoreistor)
+  * Support for Thermistor
 
 **v1.0: Beta release (19 June 2021)**
 * General
