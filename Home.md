@@ -46,7 +46,8 @@ The following features are already addressed and merged into develop. As and whe
   * Versioning: Facility to maintain versions of changes made to a saved circuit along with a facility to view the version and to revert back to a particular version. A version is created every time a user saves the circuit.
   * Publishing workflow: Facility to configure roles (Contributor, Reviewer) and a configurable workflow such that a circuit moves from state 1 to state N; based on the review mechanisms where State 1 denotes that the circuit is visible only to the user while State N denotes that the circuit is visible to everyone. 
   * Reporting: Facility to report a circuit if there are any issues/errors.
-  * Feature to add/delete circuits from the gallery by a user having Staff [eSim] role.
+  * Feature to add/delete circuits from the gallery by a user having Staff [eSim] role
+  * Facility to import Kicad circuits. Some issues need to be addressed like loading a circuit whose components do not exist on our system, nested connnections, path detection of wire. 
 * Arduino on Cloud
   * Import circuits on cloud/temporarily from the dashboard
   * Improved UI flow
