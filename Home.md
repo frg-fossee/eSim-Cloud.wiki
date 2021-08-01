@@ -48,6 +48,8 @@ The following features are already addressed and merged into develop. As and whe
   * Reporting: Facility to report a circuit if there are any issues/errors.
   * Feature to add/delete circuits from the gallery by a user having Staff [eSim] role
   * Facility to import Kicad circuits. Some issues need to be addressed like loading a circuit whose components do not exist on our system, nested connnections, path detection of wire. 
+  * Fix naming of edges and nodes
+  * Redesigned netlist generator
 * Arduino on Cloud
   * Import circuits on cloud/temporarily from the dashboard
   * Improved UI flow
