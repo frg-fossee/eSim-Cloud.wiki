@@ -4,7 +4,7 @@ Welcome to the eSim-Cloud wiki!
 * In progress
   * Component parameters (eSim)
   * Support DHT11 sensor
-  * LTI (eSim and Arduino)
+  * LTI (Arduino)
   * Versioning (Arduino)
   * Workflow (Arduino)
 * eSim and Arduino
@@ -50,6 +50,7 @@ The following features are already addressed and merged into develop. As and whe
   * Facility to import Kicad circuits. Some issues need to be addressed like loading a circuit whose components do not exist on our system, nested connnections, path detection of wire. 
   * Fix naming of edges and nodes
   * Redesigned netlist generator
+  * LTI: Facility to include a circuit as an assignment on an LMS where a circuit can be viewed, simulated, and submitted by a student.
 * Arduino on Cloud
   * Import circuits on cloud/temporarily from the dashboard
   * Improved UI flow
