@@ -51,6 +51,7 @@ The following features are already addressed and merged into develop. As and whe
   * Fix naming of edges and nodes
   * Redesigned netlist generator
   * LTI: Facility to include a circuit as an assignment on an LMS where a circuit can be viewed, simulated, and submitted by a student.
+  * Support for noise analysis simulation mode
 * Arduino on Cloud
   * Import circuits on cloud/temporarily from the dashboard
   * Improved UI flow
@@ -68,6 +69,7 @@ The following features are already addressed and merged into develop. As and whe
   * Support for L293D component
   * Support for LDR (Photoreistor)
   * Support for Thermistor
+  * Versioning: Facility to maintain versions of changes made to a saved circuit along with a facility to view the version and to revert back to a particular version. A version is created every time a user saves the circuit.
 
 **v1.0: Beta release (19 June 2021)**
 * General
