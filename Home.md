@@ -2,10 +2,8 @@ Welcome to the eSim-Cloud wiki!
 
 # Features required
 * In progress
-  * Component parameters (eSim)
   * Support DHT11 sensor
   * LTI (Arduino)
-  * Versioning (Arduino)
   * Workflow (Arduino)
 * eSim and Arduino
   * Assignment creation support (teacher-student relationship)
