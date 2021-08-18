@@ -26,8 +26,12 @@ Welcome to the eSim-Cloud wiki!
 **v1.2 (Yet to be tagged)**
 
 The following features are already addressed and merged into develop. As and when some more concrete features are added, the same shall be committed to the develop branch and then shall be merged to the master branch. After which a release will be tagged.
+* eSim on Cloud
+  * Added 3 more circuits to the gallery
 * Arduino on Cloud
   * Fixed issue with login in dev environment for Arduino
+  * Fix issue with deleting a circuit
+  * Fix sharing of a circuit
 
 **v1.1: Updated Beta Release (13 August 2021)**
 
