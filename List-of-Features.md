@@ -1,5 +1,3 @@
-# List of Features
+# eSim on Cloud
 
-## eSim on Cloud
-
-## Arduino on Cloud
+# Arduino on Cloud
