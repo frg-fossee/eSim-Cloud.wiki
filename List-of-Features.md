@@ -22,6 +22,7 @@
   * Import circuit
     * .json
     * kicad v5
+  * Share circuit
   * Add/Remove favourite components
   * Print circuit
   * Change paper size (A1 to A5)
@@ -38,6 +39,9 @@
 * Dashboard
   * Schematics
   * Projects
+    * Create 
+    * Publish using a reviewing workflow
+    * Reporting mechanism
   * LTI Apps
 * Simulation statistics
   * Set max simulation time limit
