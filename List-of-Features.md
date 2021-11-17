@@ -24,4 +24,9 @@
   * Print circuit
   * Change paper size (A1 to A5)
   * Change layout (portrait, landscape)
+  * Other editor features
+    * Undo, Redo
+    * Rotate component
+    * Zoom in/out
+    * Delete component
 # Arduino on Cloud
