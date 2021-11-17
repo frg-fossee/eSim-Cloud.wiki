@@ -54,3 +54,14 @@
 * Login/Logout affects other opened tabs
 
 # Arduino on Cloud
+* Schematic editor
+  * Create and save
+  * Maintain versions on each save. Create variations
+  * Drag and drop components and connect them
+    * General: Resistor, breadboard
+    * Controller: Arduino UNO
+    * Output: Buzzer, LED, Motor, RGB LED, Servo motor, Seven segment display, LCD 16x2
+    * Input: Push button, Ultrasonic distance sensor, PIR sensor, Slid switch, Gas sensor MQ2, Temperature sensor TMP36, Potentiometer, Photo resistor, Thermistor
+    * Sources: 9V batter, Coin cell 3V
+    * Drivers: Motor driver L298N, L293D
+    * Miscellaneous: Relay module, label
