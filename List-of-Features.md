@@ -1,3 +1,27 @@
 # eSim on Cloud
-
+* Schematic editor
+  * Drag and drop components and connect them
+  * Set parameters/values for each component
+  * Use additional available libraries 
+  * Upload libraries (.lib & .dcm) and use it's components
+  * ERC Check
+  * Generate netlist
+  * Simulate
+    * DC Solver
+    * DC Sweep
+    * Transient Analysis
+    * AC Analysis
+    * Transfer function analysis
+    * Noise analysis
+  * Export circuit
+    * .json
+    * .svg
+    * .png
+    * .jpg
+  * Import circuit
+    * .json
+    * kicad v5
+  * Print circuit
+  * Change paper size (A1 to A5)
+  * Change layout (portrait, landscape)
 # Arduino on Cloud
