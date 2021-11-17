@@ -34,6 +34,7 @@
     * Delete component
 * Gallery: Set of pre-drawn circuits that can be simulated
 * Simulator: Write netlist and simulate
+* Error handling while simulating (circuit/netlist)
 * Projects
   * Create 
   * Publish using a reviewing workflow
