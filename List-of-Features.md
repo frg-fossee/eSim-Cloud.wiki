@@ -67,13 +67,22 @@
     * Miscellaneous: Relay module, label
   * Write code (.ino)
   * Simulate
-  * Export
+  * View component list
+  * Auto arrange wires
+  * Export circuit
     * .json
     * .svg
     * .png
     * .jpg
-  * View component list
-  * Auto arrange wires
+  * Import circuit
+    * .json
+  * Share circuit
   * Other editor features
     * Undo, Redo
     * Zoom in/out
+* Gallery
+  * View and simulate
+  * Add/Delete circuit to/from gallery (Arduino Staff)
+* Dashboard
+  * Schematics
+  * LTI Apps
