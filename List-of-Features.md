@@ -1,5 +1,7 @@
 # eSim on Cloud
 * Schematic editor
+  * Create and save
+  * Maintain versions on each save. Create variations
   * Drag and drop components and connect them
   * Set parameters/values for each component
   * Use additional available libraries 
@@ -32,7 +34,9 @@
     * Rotate component
     * Zoom in/out
     * Delete component
-* Gallery: Set of pre-drawn circuits that can be simulated
+* Gallery
+  * View and simulate
+  * Add/Delete circuit to/from gallery (eSim Staff)
 * Simulator: Write netlist and simulate
 * Error handling while simulating (circuit/netlist)
 * Projects
