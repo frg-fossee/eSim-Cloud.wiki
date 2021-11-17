@@ -55,7 +55,7 @@
 
 # Arduino on Cloud
 * Schematic editor
-  * Create and save
+  * Create and save (temporary, cloud)
   * Maintain versions on each save. Create variations
   * Drag and drop components and connect them
     * General: Resistor, breadboard
@@ -65,3 +65,15 @@
     * Sources: 9V batter, Coin cell 3V
     * Drivers: Motor driver L298N, L293D
     * Miscellaneous: Relay module, label
+  * Write code (.ino)
+  * Simulate
+  * Export
+    * .json
+    * .svg
+    * .png
+    * .jpg
+  * View component list
+  * Auto arrange wires
+  * Other editor features
+    * Undo, Redo
+    * Zoom in/out
