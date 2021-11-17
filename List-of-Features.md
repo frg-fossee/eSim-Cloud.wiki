@@ -29,4 +29,9 @@
     * Rotate component
     * Zoom in/out
     * Delete component
+* Gallery: Set of pre-drawn circuits that can be simulated
+* Simulator: Write netlist and simulate
+* Projects
+* LTI
+
 # Arduino on Cloud
