@@ -35,16 +35,17 @@
 * Gallery: Set of pre-drawn circuits that can be simulated
 * Simulator: Write netlist and simulate
 * Projects
+  * Create 
+  * Publish using a reviewing workflow
+  * Reporting mechanism
 * LTI
 * Dashboard
   * Schematics
   * Projects
-    * Create 
-    * Publish using a reviewing workflow
-    * Reporting mechanism
   * LTI Apps
 * Simulation statistics
   * Set max simulation time limit
   * Run time statistics (Execution time Vs number of simulations)
+* Login/Logout affects other opened tabs
 
 # Arduino on Cloud
