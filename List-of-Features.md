@@ -13,6 +13,7 @@
     * AC Analysis
     * Transfer function analysis
     * Noise analysis
+  * Compare simulation results of the same type
   * Export circuit
     * .json
     * .svg
@@ -38,5 +39,8 @@
   * Schematics
   * Projects
   * LTI Apps
+* Simulation statistics
+  * Set max simulation time limit
+  * Run time statistics (Execution time Vs number of simulations)
 
 # Arduino on Cloud
