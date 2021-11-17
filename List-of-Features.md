@@ -21,6 +21,7 @@
   * Import circuit
     * .json
     * kicad v5
+  * Add/Remove favourite components
   * Print circuit
   * Change paper size (A1 to A5)
   * Change layout (portrait, landscape)
@@ -33,5 +34,9 @@
 * Simulator: Write netlist and simulate
 * Projects
 * LTI
+* Dashboard
+  * Schematics
+  * Projects
+  * LTI Apps
 
 # Arduino on Cloud
