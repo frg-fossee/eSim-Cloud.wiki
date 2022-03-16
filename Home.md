@@ -33,6 +33,7 @@ The following features are already addressed and merged into develop. As and whe
   * Fixed issue with login in dev environment for Arduino
   * Fix issue with deleting a circuit
   * Fix sharing of a circuit
+  * Enhancing the buzzer so as to play songs on Arduino (https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Frobsoncouto%2Farduino-songs&sa=D&sntz=1&usg=AOvVaw0Ojj3yyAOFFcV2AzE05wCO)
 
 **v1.1: Updated Beta Release (13 August 2021)**
 
