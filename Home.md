@@ -35,6 +35,7 @@ The following features are already addressed and merged into develop. As and whe
   * Fix sharing of a circuit
   * Enhancing the buzzer so as to play songs on Arduino (https://github.com/robsoncouto/arduino-songs)
   * Facility to write assembly code to simulate arduino circuit (https://github.com/frg-fossee/eSim-Cloud/blob/develop/Enhancements/Arduino/Assembly_support.md)
+  * Highlight all pins on breadboard that are connected internally to the pin on which the mouse pointer is hovered on. (https://github.com/frg-fossee/eSim-Cloud/pull/464)
 
 **v1.1: Updated Beta Release (13 August 2021)**
 
