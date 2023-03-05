@@ -3,7 +3,6 @@ Welcome to the eSim-Cloud wiki!
 # Features required
 * In progress
   * Support DHT11 sensor
-  * LTI (Arduino)
   * Workflow (Arduino)
 * eSim and Arduino
   * Assignment creation support (teacher-student relationship)
@@ -30,6 +29,8 @@ The following features are already addressed and merged into develop. As and whe
   * Added 3 more circuits to the gallery
   * Basic autograding
 * Arduino on Cloud
+  * LTI Support added
+  * Basic autograding
   * Fixed issue with login in dev environment for Arduino
   * Fix issue with deleting a circuit
   * Fix sharing of a circuit
