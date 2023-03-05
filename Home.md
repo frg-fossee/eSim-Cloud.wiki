@@ -36,6 +36,13 @@ The following features are already addressed and merged into develop. As and whe
   * Enhancing the buzzer so as to play songs on Arduino (https://github.com/robsoncouto/arduino-songs)
   * Facility to write assembly code to simulate arduino circuit (https://github.com/frg-fossee/eSim-Cloud/blob/develop/Enhancements/Arduino/Assembly_support.md)
   * Highlight all pins on breadboard that are connected internally to the pin on which the mouse pointer is hovered on. (https://github.com/frg-fossee/eSim-Cloud/pull/464)
+  * Fix bug: moving of push button after simulating (https://github.com/frg-fossee/eSim-Cloud/pull/466)
+  * Fix bugs of LED: Should not simulate if negative connected to some pin, should simulate if positive is connected to a pin with a resistor, should simulate if neg of led is connected to designated low pin. (https://github.com/frg-fossee/eSim-Cloud/pull/467)
+  * Fix bugs of buzzer: Should not simulate if negative connected to some pin, should simulate if positive is connected to a pin with a resistor, should simulate if neg of buzzer is connected to designated low pin. (https://github.com/frg-fossee/eSim-Cloud/pull/475)
+  * Fix bugs of servo mototr: should simulate after deleting and connecting back the wire of Signal pin. Should not simulate if (a) GND connected to unprogrammed Arduino pin, (b) GND connected to disconnected Resistor, (c) POWER connected to unprogrammed Arduino pin, (d) POWER and GND connected to each other, (e) POWER connected to GND of Arduino and GND connected to 5v of Arduino. (https://github.com/frg-fossee/eSim-Cloud/pull/477)
+  * Fix bugs of RGB LED: Should not simulate if (a) Cathode pin connected to an unconnected resistor, (b) Cathode pin connected to a 5V pin. (https://github.com/frg-fossee/eSim-Cloud/pull/481)
+  * Fix bugs of 2 Arduino: Same code getting displayed for both arduino, .ino code of 1st arduino gets overwritten by the second one. (https://github.com/frg-fossee/eSim-Cloud/pull/479)
+
 
 **v1.1: Updated Beta Release (13 August 2021)**
 
