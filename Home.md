@@ -43,6 +43,7 @@ The following features are already addressed and merged into develop. As and whe
   * Fix bugs of servo mototr: should simulate after deleting and connecting back the wire of Signal pin. Should not simulate if (a) GND connected to unprogrammed Arduino pin, (b) GND connected to disconnected Resistor, (c) POWER connected to unprogrammed Arduino pin, (d) POWER and GND connected to each other, (e) POWER connected to GND of Arduino and GND connected to 5v of Arduino. (https://github.com/frg-fossee/eSim-Cloud/pull/477)
   * Fix bugs of RGB LED: Should not simulate if (a) Cathode pin connected to an unconnected resistor, (b) Cathode pin connected to a 5V pin. (https://github.com/frg-fossee/eSim-Cloud/pull/481)
   * Fix bugs of 2 Arduino: Same code getting displayed for both arduino, .ino code of 1st arduino gets overwritten by the second one. (https://github.com/frg-fossee/eSim-Cloud/pull/479)
+  * While dragging the breadboard, drag all the components that are placed on it. (https://github.com/frg-fossee/eSim-Cloud/pull/485)
 
 
 **v1.1: Updated Beta Release (13 August 2021)**
