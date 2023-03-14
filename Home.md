@@ -44,6 +44,7 @@ The following features are already addressed and merged into develop. As and whe
   * Fix bugs of RGB LED: Should not simulate if (a) Cathode pin connected to an unconnected resistor, (b) Cathode pin connected to a 5V pin. (https://github.com/frg-fossee/eSim-Cloud/pull/481)
   * Fix bugs of 2 Arduino: Same code getting displayed for both arduino, .ino code of 1st arduino gets overwritten by the second one. (https://github.com/frg-fossee/eSim-Cloud/pull/479)
   * While dragging the breadboard, drag all the components that are placed on it. (https://github.com/frg-fossee/eSim-Cloud/pull/485)
+  * LED to read value of resistance, Scaling output voltage per resistance of Potentiometer, Allowed Potentiometer to send Resistance to connected LEDs, Potentiometer pin connection checks (https://github.com/frg-fossee/eSim-Cloud/pull/493)
 
 
 **v1.1: Updated Beta Release (13 August 2021)**
