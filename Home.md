@@ -22,9 +22,8 @@ Welcome to the eSim-Cloud wiki!
 
 
 # Releases
-**v1.2 (Yet to be tagged)**
+**v1.2: Updated Beta Release (15 March 2023)**
 
-The following features are already addressed and merged into develop. As and when some more concrete features are added, the same shall be committed to the develop branch and then shall be merged to the master branch. After which a release will be tagged.
 * eSim on Cloud
   * Added 3 more circuits to the gallery
   * Basic autograding
