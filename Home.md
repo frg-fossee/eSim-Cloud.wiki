@@ -22,6 +22,14 @@ Welcome to the eSim-Cloud wiki!
 
 
 # Releases
+**Merged in develop (Yet to be tagged)**
+* eSim on Cloud 
+  * fixed: Detecting GND spice graph
+* Arduino on Cloud
+  * Disable dragging components during simulation
+  * Disable adding new components during simulation
+  * Disable specific actions like undo, redo, deleting components, during simulation 
+
 **v1.2: Updated Beta Release (15 March 2023)**
 
 * eSim on Cloud
