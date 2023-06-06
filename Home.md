@@ -29,6 +29,7 @@ Welcome to the eSim-Cloud wiki!
   * Disable dragging components during simulation
   * Disable adding new components during simulation
   * Disable specific actions like undo, redo, deleting components, during simulation 
+  * Disable drawing wires to connect components
 
 **v1.2: Updated Beta Release (15 March 2023)**
 
